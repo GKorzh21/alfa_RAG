@@ -1,0 +1,17 @@
+# Python 3.10+ (tested on 3.13)
+#
+# ВАЖНО: torch ставится с CUDA-сборкой отдельно (под драйвер CUDA 12.6):
+#   pip install torch==2.11.0+cu126 --index-url https://download.pytorch.org/whl/cu126
+# затем остальное:
+#   pip install -r requirements.txt
+
+sentence-transformers
+transformers
+accelerate
+bitsandbytes            # 4-bit квантизация LLM (нужна CUDA)
+faiss-cpu
+langchain-core
+langchain-text-splitters
+pandas
+pyarrow
+numpy

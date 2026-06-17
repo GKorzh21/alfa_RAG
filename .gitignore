@@ -1,0 +1,30 @@
+# --- caches / generated artifacts ---
+cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- organizer-provided data (large; place locally to run) ---
+websites.csv
+questions.csv
+sample_submission.csv
+questions_small.csv
+
+# --- generated outputs ---
+submission*.csv
+
+# --- task materials ---
+*.pdf
+
+# --- virtual envs / models (never commit) ---
+rag_env/
+.venv/
+venv/
+*.faiss
+*.npy
+*.parquet
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
